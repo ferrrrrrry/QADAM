@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>«Антик» — QADAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo-white.svg" alt="QADAM" class="nav-logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#catalog">Каталог</a></li>
+    <li><a href="index.html#why">О нас</a></li>
+    <li><a href="index.html#projects">Объекты</a></li>
+    <li><a href="index.html#contact">Контакты</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="https://wa.me/77001234567" class="btn-nav btn-nav-ghost">WhatsApp</a>
+    <a href="index.html#contact" class="btn-nav btn-nav-primary">Получить прайс</a>
+  </div>
+  <button class="burger" id="burger" onclick="toggleMenu()" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html#catalog" onclick="toggleMenu()">Каталог</a></li>
+    <li><a href="index.html#why" onclick="toggleMenu()">О нас</a></li>
+    <li><a href="index.html#projects" onclick="toggleMenu()">Объекты</a></li>
+    <li><a href="index.html#contact" onclick="toggleMenu()">Контакты</a></li>
+  </ul>
+  <div class="mobile-menu-cta">
+    <a href="https://wa.me/77001234567" class="btn btn-wa" onclick="toggleMenu()">WhatsApp</a>
+    <a href="index.html#contact" class="btn btn-primary" onclick="toggleMenu()">Получить прайс</a>
+  </div>
+</div>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="index.html">Главная</a>
+  <span>/</span>
+  <a href="index.html#catalog">Каталог</a>
+  <span>/</span>
+  <span>«Антик»</span>
+</div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+
+  <!-- GALLERY -->
+  <div class="product-gallery">
+    <div class="gallery-main" id="galleryMain">
+      <div class="gallery-placeholder">
+        <svg viewBox="0 0 600 400" width="100%" height="100%">
+          <defs><pattern id="pg_antik1" width="50" height="36" patternUnits="userSpaceOnUse">
+            <rect x="1" y="1" width="22" height="16" fill="#332B24" rx="2"/>
+            <rect x="25" y="1" width="24" height="16" fill="#2E2620" rx="2"/>
+            <rect x="1" y="19" width="24" height="16" fill="#2E2620" rx="2"/>
+            <rect x="27" y="19" width="22" height="16" fill="#332B24" rx="2"/>
+          </pattern></defs>
+          <rect width="600" height="400" fill="#2A2724"/>
+          <rect width="600" height="400" fill="url(#pg_antik1)" opacity="0.6"/>
+          <text x="50%" y="50%" fill="rgba(255,255,255,0.2)" font-family="Manrope,sans-serif" font-size="14" font-weight="600" text-anchor="middle" dominant-baseline="middle">Фото появится здесь</text>
+        </svg>
+      </div>
+      <div class="gallery-badges"></div>
+    </div>
+    <div class="gallery-thumbs" id="galleryThumbs">
+      <div class="gallery-thumb active" onclick="setThumb(this, 0)">
+        <div class="gallery-placeholder small"><svg viewBox="0 0 100 80"><rect width="100" height="80" fill="#332B24"/><rect width="100" height="80" fill="url(#pg_antik1)" opacity="0.5"/></svg></div>
+      </div>
+      <div class="gallery-thumb" onclick="setThumb(this, 1)">
+        <div class="gallery-placeholder small" style="background:#2A2724;"></div>
+      </div>
+      <div class="gallery-thumb" onclick="setThumb(this, 2)">
+        <div class="gallery-placeholder small" style="background:#252220;"></div>
+      </div>
+      <div class="gallery-thumb" onclick="setThumb(this, 3)">
+        <div class="gallery-placeholder small" style="background:#1A1816;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFO -->
+  <div class="product-info">
+    <p class="section-eyebrow">Тротуарная плитка</p>
+    <h1 class="product-title">«Антик»</h1>
+    <p class="product-desc">Состаренная поверхность с имитацией натурального камня. Придаёт объектам исторический облик и благородную текстуру.</p>
+
+    <!-- KEY SPECS -->
+    <div class="product-key-specs">
+      <div class="key-spec">
+        <div class="key-spec-val">М-400</div>
+        <div class="key-spec-label">Прочность</div>
+      </div>
+      <div class="key-spec">
+        <div class="key-spec-val">F200</div>
+        <div class="key-spec-label">Морозостойкость</div>
+      </div>
+      <div class="key-spec">
+        <div class="key-spec-val">≤6%</div>
+        <div class="key-spec-label">Водопоглощение</div>
+      </div>
+      <div class="key-spec">
+        <div class="key-spec-val">60 мм</div>
+        <div class="key-spec-label">Толщина</div>
+      </div>
+    </div>
+
+    <!-- COLORS -->
+    <div class="product-colors-block">
+      <p class="product-section-label">Цветовые решения</p>
+      <div class="product-colors-row">
+        <div class="pcolor active" style="background:#C8BFB0;" title="Серый натуральный" onclick="selectColor(this)"></div>
+        <div class="pcolor" style="background:#9B4E2A;" title="Терракота" onclick="selectColor(this)"></div>
+        <div class="pcolor" style="background:#3D4A30;" title="Зелёный" onclick="selectColor(this)"></div>
+        <div class="pcolor" style="background:#1C1C1E;" title="Графит" onclick="selectColor(this)"></div>
+      </div>
+      <p class="product-color-name" id="colorName">Серый натуральный</p>
+    </div>
+
+    <!-- CTA -->
+    <div class="product-cta">
+      <a href="index.html#contact" class="btn btn-primary">Запросить цену →</a>
+      <a href="https://wa.me/77001234567" class="btn btn-wa">WhatsApp</a>
+      <a href="index.html#contact" class="btn btn-secondary">Получить консультацию</a>
+    </div>
+
+    <a href="#" class="product-pdf-link" onclick="return false;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg>
+      Скачать PDF с характеристиками
+    </a>
+  </div>
+</section>
+
+<!-- INSTALLATION PHOTO -->
+<section class="install-section">
+  <p class="section-eyebrow">Применение</p>
+  <h2 class="section-title">Фото укладки</h2>
+  <div class="install-grid">
+    <div class="install-cell">
+      <div class="install-placeholder">
+        <svg viewBox="0 0 400 300" width="100%" height="100%">
+          <rect width="400" height="300" fill="#2A2724"/>
+          <rect width="400" height="300" fill="url(#pg_antik1)" opacity="0.4"/>
+          <text x="50%" y="50%" fill="rgba(255,255,255,0.2)" font-family="Manrope,sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle">Фото укладки</text>
+        </svg>
+      </div>
+    </div>
+    <div class="install-cell">
+      <div class="install-placeholder" style="background:#252220;"></div>
+    </div>
+    <div class="install-cell">
+      <div class="install-placeholder" style="background:#1E1C1A;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="product-video-section">
+  <p class="section-eyebrow">Видео</p>
+  <h2 class="section-title section-title-white">Видео о продукте</h2>
+  <div class="product-video-wrap">
+    <video class="product-video" controls preload="none">
+      <source src="0514(1).mp4" type="video/mp4">
+    </video>
+    <div class="reel-play-btn" onclick="playReel(this)">
+      <svg viewBox="0 0 64 64" fill="none">
+        <circle cx="32" cy="32" r="32" fill="rgba(181,82,42,0.9)"/>
+        <polygon points="26,20 48,32 26,44" fill="#fff"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS TABLE -->
+<section class="specs-section">
+  <div class="specs-inner">
+    <div class="specs-left">
+      <p class="section-eyebrow">Технические данные</p>
+      <h2 class="section-title">Характеристики</h2>
+    </div>
+    <div class="specs-right">
+      <table class="specs-table">
+        <tbody>
+          <tr><td class="spec-key">Размеры</td><td class="spec-val">95×160 / 85×160 мм</td></tr>
+          <tr><td class="spec-key">Толщина</td><td class="spec-val">60 мм</td></tr>
+          <tr><td class="spec-key">Марка прочности</td><td class="spec-val">М-400</td></tr>
+          <tr><td class="spec-key">Морозостойкость</td><td class="spec-val">F200</td></tr>
+          <tr><td class="spec-key">Водопоглощение</td><td class="spec-val">не более 6%</td></tr>
+          <tr><td class="spec-key">Метод производства</td><td class="spec-val">Вибропрессование (HESS, Германия)</td></tr>
+          <tr><td class="spec-key">Вес</td><td class="spec-val">≈138 кг/м²</td></tr>
+          <tr><td class="spec-key">Расход на м²</td><td class="spec-val">~45 шт/м²</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALLATION SCHEMES -->
+<section class="scheme-section">
+  <p class="section-eyebrow">Укладка</p>
+  <h2 class="section-title">Схемы раскладки</h2>
+  <div class="scheme-grid">
+    <div class="scheme-card">
+      <div class="scheme-img">
+        <svg viewBox="0 0 200 160" width="200" height="160">
+          <defs><pattern id="ps_antik1" width="50" height="36" patternUnits="userSpaceOnUse">
+            <rect x="1" y="1" width="22" height="16" fill="#D4C9B5" rx="2"/>
+            <rect x="25" y="1" width="24" height="16" fill="#C8BFB0" rx="2"/>
+            <rect x="1" y="19" width="24" height="16" fill="#C8BFB0" rx="2"/>
+            <rect x="27" y="19" width="22" height="16" fill="#D4C9B5" rx="2"/>
+          </pattern></defs>
+          <rect width="200" height="160" fill="#E8E6E0"/>
+          <rect width="200" height="160" fill="url(#ps_antik1)"/>
+        </svg>
+      </div>
+      <p class="scheme-name">Рандомный расклад</p>
+    </div>
+    <div class="scheme-card">
+      <div class="scheme-img">
+        <svg viewBox="0 0 200 160" width="200" height="160">
+          <defs><pattern id="ps_antik2" width="50" height="18" patternUnits="userSpaceOnUse">
+            <rect x="1" y="1" width="22" height="16" fill="#D4C9B5" rx="2"/>
+            <rect x="25" y="1" width="24" height="16" fill="#C8BFB0" rx="2"/>
+          </pattern></defs>
+          <rect width="200" height="160" fill="#E8E6E0"/>
+          <rect width="200" height="160" fill="url(#ps_antik2)"/>
+        </svg>
+      </div>
+      <p class="scheme-name">Горизонтальный расклад</p>
+    </div>
+    <div class="scheme-card">
+      <div class="scheme-img">
+        <svg viewBox="0 0 200 160" width="200" height="160">
+          <defs><pattern id="ps_antik3" width="50" height="36" patternUnits="userSpaceOnUse">
+            <rect x="1" y="1" width="22" height="16" fill="#9B4E2A" rx="2" opacity="0.7"/>
+            <rect x="25" y="1" width="24" height="16" fill="#D4C9B5" rx="2"/>
+            <rect x="1" y="19" width="24" height="16" fill="#D4C9B5" rx="2"/>
+            <rect x="27" y="19" width="22" height="16" fill="#9B4E2A" rx="2" opacity="0.7"/>
+          </pattern></defs>
+          <rect width="200" height="160" fill="#E8E6E0"/>
+          <rect width="200" height="160" fill="url(#ps_antik3)"/>
+        </svg>
+      </div>
+      <p class="scheme-name">Двухцветный расклад</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><img src="logo-white.svg" alt="QADAM" style="height:32px;opacity:0.85;"></div>
+  <p class="footer-copy">© 2024 QADAM Kazakhstan. Все права защищены.</p>
+  <div class="footer-links">
+    <a href="#">Политика конфиденциальности</a>
+    <a href="#">Реквизиты</a>
+    <a href="index.html#catalog">Каталог</a>
+  </div>
+</footer>
+
+<!-- STICKY CTA (mobile) -->
+<div class="product-sticky-cta">
+  <a href="index.html#contact" class="btn btn-primary" style="flex:1;justify-content:center;">Запросить цену</a>
+  <a href="https://wa.me/77001234567" class="btn btn-wa" style="flex:1;justify-content:center;">WhatsApp</a>
+</div>
+
+<script src="index.js"></script>
+<script>
+function setThumb(el, idx) {
+  document.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+}
+function selectColor(el) {
+  document.querySelectorAll('.pcolor').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('colorName').textContent = el.getAttribute('title');
+}
+function playReel(btn) {
+  const video = btn.closest('.product-video-wrap').querySelector('.product-video');
+  video.play();
+  btn.classList.add('hidden');
+}
+</script>
+</body>
+</html>
